@@ -38,7 +38,7 @@ Lite lets you build a `.3ds` image locally using the original SV3DS CIA and game
 5. Copy the entire `Content` directory from your own PC installation of Stardew Valley 1.6 to:
 
    ```text
-   peel/save/Azahar/sdmc/3ds/sdv3ds/Content/
+   peel/save/Azahar/sdmc/3ds/sdv3ds/
    ```
 
    **First-time setup:** If `sdmc` already exists but the `3ds` or `sdv3ds` folders are missing, create them manually: create `3ds` inside `sdmc`, then `sdv3ds` inside `3ds`. Copy the complete PC `Content` folder into `sdv3ds`. Use the exact spelling and letter case. If `sdmc` itself is missing, initialize Peel first and check its actual virtual SD-card location before proceeding.
