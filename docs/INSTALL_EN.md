@@ -19,11 +19,15 @@
 
    On Linux/macOS, use `python3` if needed.
 
-3. After `SUCCESS`, copy `Stardew_Valley_BananaOS_v1.0_Lite.3ds` to `roms/3ds/` on the console. The original CIA is not modified. The script refuses mismatched input or an existing output.
+3. After `SUCCESS`, copy `Stardew_Valley_BananaOS_v1.0_Lite.3ds` to `roms/3ds/` on the console (create the `3ds` folder inside `roms` if missing). The original CIA is not modified. The script refuses mismatched input or an existing output.
 
 ## Install game resources
 
-With Peel closed, copy the complete Content folder into its virtual SD card:
+Close Peel.
+
+**First-time setup:** If `sdmc` already exists but the `3ds` or `sdv3ds` folders are missing, create them manually: create `3ds` inside `sdmc`, then `sdv3ds` inside `3ds`. Copy the complete PC `Content` folder into `sdv3ds`. Use the exact spelling and letter case. If `sdmc` itself is missing, initialize Peel first and check its actual virtual SD-card location before proceeding.
+
+The resulting virtual SD-card layout should be:
 
 ```text
 peel/save/Azahar/sdmc/

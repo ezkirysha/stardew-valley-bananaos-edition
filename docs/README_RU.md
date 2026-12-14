@@ -18,7 +18,7 @@
 
 ## Быстрый старт
 
-Скачайте архив сборщика из **Releases** или используйте папку [builder](../builder/). Установите Python 3.9+, скачайте оригинальный CIA [SV3DS 0.1.226](https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.226) и перетащите его на `build.bat`. Полученный ROM поместите в `roms/3ds/`. Папку Content из своей PC-версии Stardew Valley 1.6 поместите в `peel/save/Azahar/sdmc/3ds/sdv3ds/Content/`. Запустите игру и выполните конвертацию, включив звук.
+Скачайте архив сборщика из **Releases** или используйте папку [builder](../builder/). Установите Python 3.9+, скачайте оригинальный CIA [SV3DS 0.1.226](https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.226) и перетащите его на `build.bat`. Полученный ROM поместите в `roms/3ds/` (при необходимости создайте папку `3ds` внутри `roms`). Если внутри `sdmc` отсутствуют папки `3ds` или `sdv3ds`, создайте недостающие папки вручную перед копированием `Content`. Папку Content из своей PC-версии Stardew Valley 1.6 поместите в `peel/save/Azahar/sdmc/3ds/sdv3ds/Content/`. Запустите игру и выполните конвертацию, включив звук.
 
 [Подробная инструкция](INSTALL_RU.md) · [FAQ](FAQ.md)
 

@@ -34,12 +34,14 @@ Lite lets you build a `.3ds` image locally using the original SV3DS CIA and game
 1. Download `BananaOS_Lite_v1.0_Builder.zip` from this repository's **Releases** section, or use the files in [builder/](builder/).
 2. Download `sdv3ds.cia` from [SV3DS v0.1.226](https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.226) and install [Python 3.9 or newer](https://www.python.org/downloads/).
 3. Extract the builder and drag the CIA onto `build.bat` (Windows). The output is `Stardew_Valley_BananaOS_v1.0_Lite.3ds`. On other platforms use `python3 build_lite.py /path/to/sdv3ds.cia`.
-4. Copy the output to the console's `roms/3ds/` directory.
+4. Copy the output to the console's `roms/3ds/` directory (create the `3ds` folder inside `roms` if missing).
 5. Copy the entire `Content` directory from your own PC installation of Stardew Valley 1.6 to:
 
    ```text
    peel/save/Azahar/sdmc/3ds/sdv3ds/Content/
    ```
+
+   **First-time setup:** If `sdmc` already exists but the `3ds` or `sdv3ds` folders are missing, create them manually: create `3ds` inside `sdmc`, then `sdv3ds` inside `3ds`. Copy the complete PC `Content` folder into `sdv3ds`. Use the exact spelling and letter case. If `sdmc` itself is missing, initialize Peel first and check its actual virtual SD-card location before proceeding.
 
 6. Launch the game, choose your language and enable audio conversion. Allow the initial conversion to finish.
 

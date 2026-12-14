@@ -15,6 +15,7 @@ Original port release: https://github.com/gonzalo-araoz/SV3DS-releases/releases/
 
 For the Lite Edition, copy the Content folder from your PC game installation to the virtual SD card:
 peel/save/Azahar/sdmc/3ds/sdv3ds/Content/
+If `3ds` or `sdv3ds` is missing under `sdmc`, create the missing folders manually before copying `Content`.
 Launch the ROM, select your language and enable audio conversion.
 
 Customizing names: edit sdmc/3ds/sdv3ds/names.txt. The three lines specify the player name, farm name and favorite thing, respectively. Restart the game and select the corresponding fields when creating a character.
