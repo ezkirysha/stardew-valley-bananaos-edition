@@ -1,0 +1,38 @@
+🍌 STARDEW VALLEY — BANANAOS EDITION v1.0 LITE
+
+An unofficial adaptation of SV3DS 0.1.226 for the Anbernic RG DS Plus running BananaOS / Peel 3DS.
+Tested on the actual device: the game launches successfully, and Russian language support, music, sound effects, saving, loading and subsequent launches all work.
+
+What's new:
+• .3ds format for launching through Peel.
+• NoUpdate — disables the built-in update check.
+• NameFix — the player name, farm name and favorite thing can be customized in names.txt.
+• DSP AutoSetup — automatically creates the file required for audio.
+• Lite — contains no commercial game assets; uses files from your own licensed copy.
+
+The public release package is the Lite Builder. It requires Python 3.9+, the official sdv3ds.cia version 0.1.226, and your own copy of Stardew Valley for PC. English and Russian instructions are included.
+Original port release: https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.226
+
+For the Lite Edition, copy the Content folder from your PC game installation to the virtual SD card:
+peel/save/Azahar/sdmc/3ds/sdv3ds/Content/
+Launch the ROM, select your language and enable audio conversion.
+
+Customizing names: edit sdmc/3ds/sdv3ds/names.txt. The three lines specify the player name, farm name and favorite thing, respectively. Restart the game and select the corresponding fields when creating a character.
+
+Known limitation: exit the game through the Peel menu, as the in-game exit option may result in a black screen. Back up your save files before experimenting with different builds.
+
+Credits and contributors:
+• Eric Barone (ConcernedApe) — creator of the original Stardew Valley game.
+• Gonzalo Araoz (Gonza) — creator and lead developer of SV3DS, the unofficial Nintendo 3DS port.
+• CrisPH7 — control layout and port testing.
+• jsj9605222-ux — Korean translation of the port.
+• ezkirysha — SV3DS adaptation for BananaOS / Peel 3DS, including the Lite edition.
+• ChatGPT (OpenAI) — technical assistance with the adaptation.
+
+SV3DS developer's GitHub: https://github.com/gonzalo-araoz
+Original port repository: https://github.com/gonzalo-araoz/SV3DS-releases
+SV3DS releases: https://github.com/gonzalo-araoz/SV3DS-releases/releases
+
+Special thanks to Gonzalo Araoz and the SV3DS contributors for developing the port on which BananaOS Edition is based.
+
+This is an unofficial modification. The builder does not include Stardew Valley game assets, a built ROM, or the complete original CIA. Please use your own licensed copy of the game.
